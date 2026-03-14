@@ -1,0 +1,29 @@
+{
+  "header": {
+    "bpm": 120,
+    "timeSignature": [4, 4],
+    "name": "Seven Nation Army"
+  },
+  "tracks": [
+    {
+      "instrument": "piano",
+      "notes": [
+        { "name": "E5", "time": 0, "duration": "4n", "velocity": 0.9 },
+        { "name": "E5", "time": 1, "duration": "4n", "velocity": 0.9 },
+        { "name": "G5", "time": 2, "duration": "4n", "velocity": 0.9 },
+        { "name": "E5", "time": 3, "duration": "4n", "velocity": 0.9 },
+        { "name": "D5", "time": 4, "duration": "4n", "velocity": 0.9 },
+        { "name": "C5", "time": 5, "duration": "4n", "velocity": 0.9 },
+        { "name": "B4", "time": 6, "duration": "2n", "velocity": 0.9 },
+
+        { "name": "E5", "time": 8, "duration": "4n", "velocity": 0.9 },
+        { "name": "E5", "time": 9, "duration": "4n", "velocity": 0.9 },
+        { "name": "G5", "time": 10, "duration": "4n", "velocity": 0.9 },
+        { "name": "E5", "time": 11, "duration": "4n", "velocity": 0.9 },
+        { "name": "D5", "time": 12, "duration": "4n", "velocity": 0.9 },
+        { "name": "C5", "time": 13, "duration": "4n", "velocity": 0.9 },
+        { "name": "B4", "time": 14, "duration": "2n", "velocity": 0.9 }
+      ]
+    }
+  ]
+}

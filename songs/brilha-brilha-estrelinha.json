@@ -1,0 +1,28 @@
+{
+  "header": {
+    "bpm": 120,
+    "timeSignature": [4, 4],
+    "name": "Brilha, Brilha Estrelinha"
+  },
+  "tracks": [
+    {
+      "instrument": "piano",
+      "notes": [
+        { "name": "C4", "time": 0, "duration": "4n", "velocity": 0.8 },
+        { "name": "C4", "time": 1, "duration": "4n", "velocity": 0.8 },
+        { "name": "G4", "time": 2, "duration": "4n", "velocity": 0.8 },
+        { "name": "G4", "time": 3, "duration": "4n", "velocity": 0.8 },
+        { "name": "A4", "time": 4, "duration": "4n", "velocity": 0.8 },
+        { "name": "A4", "time": 5, "duration": "4n", "velocity": 0.8 },
+        { "name": "G4", "time": 6, "duration": "4n", "velocity": 0.8 },
+        { "name": "F4", "time": 8, "duration": "4n", "velocity": 0.8 },
+        { "name": "F4", "time": 9, "duration": "4n", "velocity": 0.8 },
+        { "name": "E4", "time": 10, "duration": "4n", "velocity": 0.8 },
+        { "name": "E4", "time": 11, "duration": "4n", "velocity": 0.8 },
+        { "name": "D4", "time": 12, "duration": "4n", "velocity": 0.8 },
+        { "name": "D4", "time": 13, "duration": "4n", "velocity": 0.8 },
+        { "name": "C4", "time": 14, "duration": "4n", "velocity": 0.8 }
+      ]
+    }
+  ]
+}

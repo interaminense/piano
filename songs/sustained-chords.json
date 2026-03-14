@@ -1,0 +1,29 @@
+{
+  "header": {
+    "bpm": 100,
+    "timeSignature": [4, 4],
+    "name": "Sustained Chords"
+  },
+  "tracks": [
+    {
+      "instrument": "piano",
+      "notes": [
+        { "name": "C4", "time": 0, "type": "noteOn", "velocity": 0.7 },
+        { "name": "E4", "time": 0, "type": "noteOn", "velocity": 0.7 },
+        { "name": "G4", "time": 0, "type": "noteOn", "velocity": 0.7 },
+        
+        { "name": "C4", "time": 2, "type": "noteOff" },
+        { "name": "E4", "time": 2, "type": "noteOff" },
+        { "name": "G4", "time": 2, "type": "noteOff" },
+
+        { "name": "G4", "time": 2, "type": "noteOn", "velocity": 0.7 },
+        { "name": "B4", "time": 2, "type": "noteOn", "velocity": 0.7 },
+        { "name": "D5", "time": 2, "type": "noteOn", "velocity": 0.7 },
+
+        { "name": "G4", "time": 4, "type": "noteOff" },
+        { "name": "B4", "time": 4, "type": "noteOff" },
+        { "name": "D5", "time": 4, "type": "noteOff" }
+      ]
+    }
+  ]
+}
