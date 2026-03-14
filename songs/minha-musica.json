@@ -1,0 +1,18 @@
+{
+  "header": {
+    "bpm": 120,
+    "timeSignature": [4, 4],
+    "name": "Minha Música"
+  },
+  "tracks": [
+    {
+      "instrument": "piano",
+      "notes": [
+        { "name": "C4", "time": 0, "duration": "4n", "velocity": 0.8 },
+        { "name": "E4", "time": "0:1:0", "duration": "4n", "velocity": 0.7 },
+        { "name": "G4", "time": "0:2:0", "duration": "2n", "velocity": 0.9 },
+        { "name": "C5", "time": "0:3:0", "duration": "4n", "velocity": 0.8 }
+      ]
+    }
+  ]
+}
