@@ -1,8 +1,13 @@
 # Canvas Music Generator
 
-This project is a web-based interactive piano and music player built using the HTML5 Canvas and the Web Audio API.
+An interactive, AI-orchestrated piano experience built with the Web Audio API and HTML5 Canvas.
+
+## Project Motivation
+
+This project serves as a hands-on playground to practice orchestrating **Gemini AI Agents** and the **Gemini CLI**. It explores how AI agents can leverage tools, manage complex project structures, and maintain a live, functional codebase while delivering a polished and interactive user experience.
 
 ## Business Logic
+...
 
 ### 1. Interactive Piano
 
